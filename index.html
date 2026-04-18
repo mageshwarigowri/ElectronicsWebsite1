@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comme:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Comme', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#FFFFFF] text-[#131313]">
+
+    <div class="bg-[#1796A5] text-[#FFFFFF] text-center py-2.5 text-xs md:text-sm font-medium tracking-wide uppercase">
+        Summer Sale is Back! Get upto 40% discount on headphones!
+    </div>
+
+    <header class="bg-[#FFFFFF] px-6 md:px-16 py-5 flex items-center justify-between border-b border-gray-100">
+        <div class="flex items-center space-x-1 text-[#1796A5]">
+            <div class="font-black text-2xl tracking-tighter flex flex-col leading-none">
+                <a href="index.html"><img src="./Assets/Images/logo.png" alt="Logo"></a>
+            </div>
+        </div>
+
+        <nav class="hidden md:flex space-x-10 font-bold text-[#131313] uppercase text-sm tracking-tight">
+            <a href="categories.html" class="hover:text-[#1796A5] transition-colors">Categories</a>
+            <a href="about.html" class="hover:text-[#1796A5] transition-colors">About Us</a>
+        </nav>
+
+        <div class="flex items-center space-x-6">
+            <div class="relative hidden sm:block">
+                <input type="text" placeholder="Search" 
+                       class="border border-[#131313] rounded-full py-1.5 px-5 pr-10 text-sm focus:outline-none focus:ring-1 focus:ring-[#1796A5] w-48 lg:w-64 placeholder-[#131313]">
+                <i class="fa-solid fa-magnifying-glass absolute right-4 top-2.5 text-[#131313] text-sm"></i>
+            </div>
+            <div class="flex items-center space-x-5 text-xl text-[#131313]">
+                <a href="basket.html" class="hover:text-[#1796A5]"><i class="fa-solid fa-cart-shopping"></i></a>
+                <a href="#" class="hover:text-[#1796A5]"><i class="fa-regular fa-user"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-[#FFD700] overflow-hidden min-h-[550px] flex items-center">
+        <div class="absolute inset-0 z-0">
+            <img 
+                src="./assets/Images/header image.png" 
+                alt="Headphones" 
+                class="h-full w-full object-cover object-right md:object-center"
+            >
+            <div class="absolute inset-0 bg-[#FFD700]/10"></div>
+        </div>
+
+        <div class="container mx-auto px-6 md:px-16 relative z-10">
+            <div class="py-12 md:py-20 max-w-xl">
+                <p class="text-xl md:text-2xl font-medium text-[#131313] mb-2">
+                    45% Discount
+                </p>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-[#131313] leading-[1.1] mb-6 tracking-tight">
+                    Boat Rockerz 510 <br> Wireless Headphones
+                </h1>
+                <p class="text-2xl md:text-3xl font-semibold text-[#131313] mb-10">
+                    From ₹ 750
+                </p>
+                <button class="bg-[#FFFFFF] text-[#131313] font-extrabold py-3.5 px-12 rounded-full shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300 uppercase text-sm tracking-widest">
+                    Shop Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- NEW SECTIONS START HERE                        -->
+    <!-- ═══════════════════════════════════════════════ -->
+
+    <!-- Features / Trust Bar (Image 1) -->
+    <section class="px-6 md:px-16 py-6">
+        <div class="border border-[#1796A5] rounded-xl px-6 py-5 grid grid-cols-2 md:grid-cols-4 gap-6">
+            <!-- Free Shipping -->
+            <div class="flex items-start gap-3">
+                <i class="fa-solid fa-truck text-2xl text-[#131313] mt-0.5 shrink-0"></i>
+                <div>
+                    <p class="font-bold text-sm leading-snug">Free Shipping</p>
+                    <p class="text-xs text-gray-500 mt-0.5">For all Orders above 500 rupees</p>
+                </div>
+            </div>
+            <!-- 30 Days Return -->
+            <div class="flex items-start gap-3">
+                <i class="fa-solid fa-arrows-rotate text-2xl text-[#131313] mt-0.5 shrink-0"></i>
+                <div>
+                    <p class="font-bold text-sm leading-snug">30 Days Return</p>
+                    <p class="text-xs text-gray-500 mt-0.5">Seamless return for 30 days</p>
+                </div>
+            </div>
+            <!-- Secured Payment -->
+            <div class="flex items-start gap-3">
+                <i class="fa-solid fa-wallet text-2xl text-[#131313] mt-0.5 shrink-0"></i>
+                <div>
+                    <p class="font-bold text-sm leading-snug">Secured Payment</p>
+                    <p class="text-xs text-gray-500 mt-0.5">Your data is secured</p>
+                </div>
+            </div>
+            <!-- Special Gifts -->
+            <div class="flex items-start gap-3">
+                <i class="fa-solid fa-gift text-2xl text-[#131313] mt-0.5 shrink-0"></i>
+                <div>
+                    <p class="font-bold text-sm leading-snug">Special Gifts</p>
+                    <p class="text-xs text-gray-500 mt-0.5">Assured gifts for all Orders</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Products (Image 2) -->
+    <section class="px-6 md:px-16 py-8">
+        <div class="flex items-center justify-between mb-6">
+            <h2 class="text-2xl font-bold">Latest Products</h2>
+            <a href="#" class="font-bold text-sm flex items-center gap-1 hover:text-[#1796A5] transition-colors">
+                View All <i class="fa-solid fa-chevron-right text-xs"></i>
+            </a>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <!-- Product Card 1 -->
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/latest home image 1.png" alt="PlayStation" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-sm leading-snug mb-1">PlayStation PSS Disc Drive</h3>
+                    <p class="text-xs text-gray-500 mb-2">Sony</p>
+                    <div class="flex gap-0.5 mb-2 text-yellow-400 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm">
+                        <span class="line-through text-gray-400 text-xs">₹ 1500</span>
+                        <span class="text-[#1796A5] font-bold">₹ 1299</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/latest home image 2.png" alt="Drone" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-sm leading-snug mb-1">DJI Mini 4 Pro Drone Fly</h3>
+                    <p class="text-xs text-gray-500 mb-2">DJI</p>
+                    <div class="flex gap-0.5 mb-2 text-yellow-400 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm">
+                        <span class="line-through text-gray-400 text-xs">₹ 8000</span>
+                        <span class="text-[#1796A5] font-bold">₹ 7450</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/latest home image 3.png" alt="Earbuds" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-sm leading-snug mb-1">OnePlus Buds Pro Lite 3</h3>
+                    <p class="text-xs text-gray-500 mb-2">OnePlus</p>
+                    <div class="flex gap-0.5 mb-2 text-yellow-400 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm">
+                        <span class="line-through text-gray-400 text-xs">₹ 750</span>
+                        <span class="text-[#1796A5] font-bold">₹ 685</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 4 -->
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/latest home image 4.png" alt="Robot Vacuum" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-sm leading-snug mb-1">Xiaomi Mi Mop X20+ Vacuum Cleaner</h3>
+                    <p class="text-xs text-gray-500 mb-2">Xiaomi</p>
+                    <div class="flex gap-0.5 mb-2 text-yellow-400 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm">
+                        <span class="line-through text-gray-400 text-xs">₹ 12,000</span>
+                        <span class="text-[#1796A5] font-bold">₹ 10,099</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banners (Image 3) -->
+    <section class="px-6 md:px-16 py-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Banner 1 -->
+            <div class="relative rounded-2xl overflow-hidden min-h-[220px] flex items-center">
+                <img src="./Assets/Images/poster home 1.png" alt="Xiaomi Mobiles" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/40"></div>
+                <div class="relative z-10 p-8 text-white">
+                    <h3 class="text-xl md:text-2xl font-bold leading-snug mb-2">Latest Xiaomi Mobiles<br>exclusive at our Website</h3>
+                    <p class="text-sm mb-4">From ₹ 18,000</p>
+                    <a href="#" class="inline-flex items-center gap-2 bg-white text-[#131313] font-bold text-sm py-2 px-5 rounded-full hover:bg-gray-100 transition-colors">
+                        Shop Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Banner 2 -->
+            <div class="relative rounded-2xl overflow-hidden min-h-[220px] flex items-center">
+                <img src="./Assets/Images/poster home 2.png" alt="MacBook Pro" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/40"></div>
+                <div class="relative z-10 p-8 text-white">
+                    <h3 class="text-xl md:text-2xl font-bold leading-snug mb-2">MacBook Pro<br>with Smart Phone</h3>
+                    <p class="text-sm mb-4">From ₹ 40,000</p>
+                    <a href="#" class="inline-flex items-center gap-2 bg-white text-[#131313] font-bold text-sm py-2 px-5 rounded-full hover:bg-gray-100 transition-colors">
+                        Shop Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers (Image 4) -->
+    <section class="px-6 md:px-16 py-8">
+        <div class="flex items-center justify-between mb-6">
+            <h2 class="text-2xl font-bold">Best Sellers</h2>
+            <a href="#" class="font-bold text-sm flex items-center gap-1 hover:text-[#1796A5] transition-colors">
+                View All <i class="fa-solid fa-chevron-right text-xs"></i>
+            </a>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <!-- Product Card 1 -->
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/robot 10.png" alt="Air Purifier" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-sm leading-snug mb-1">Xiaomi Air Purifier 4 Compact</h3>
+                    <p class="text-xs text-gray-500 mb-2">Xiaomi</p>
+                    <div class="flex gap-0.5 mb-2 text-yellow-400 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm">
+                        <span class="line-through text-gray-400 text-xs">₹ 2000</span>
+                        <span class="text-[#1796A5] font-bold">₹ 1800</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/best sellers home 2.png" alt="Smart Speaker" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-sm leading-snug mb-1">Ark Built-in Lightning Connector</h3>
+                    <p class="text-xs text-gray-500 mb-2">ARK</p>
+                    <div class="flex gap-0.5 mb-2 text-yellow-400 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm">
+                        <span class="line-through text-gray-400 text-xs">₹ 8000</span>
+                        <span class="text-[#1796A5] font-bold">₹ 7450</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/best sellers home 3.png" alt="Party Speaker" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-sm leading-snug mb-1">JBL Party Box 110 -Small</h3>
+                    <p class="text-xs text-gray-500 mb-2">JBL</p>
+                    <div class="flex gap-0.5 mb-2 text-yellow-400 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm">
+                        <span class="line-through text-gray-400 text-xs">₹ 750</span>
+                        <span class="text-[#1796A5] font-bold">₹ 685</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 4 -->
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/best sellers home 4.png" alt="Wireless Mouse" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-sm leading-snug mb-1">Samsung Wireless Mouse</h3>
+                    <p class="text-xs text-gray-500 mb-2">Samsung</p>
+                    <div class="flex gap-0.5 mb-2 text-yellow-400 text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm">
+                        <span class="line-through text-gray-400 text-xs">₹ 12,000</span>
+                        <span class="text-[#1796A5] font-bold">₹ 10,099</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deal of the Day (Image 5) -->
+    <section class="px-6 md:px-16 py-8">
+        <h2 class="text-2xl font-bold mb-6">Deal of the Day!</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Deal Card 1 -->
+            <div class="border-2 border-[#1796A5] rounded-2xl p-4 flex items-center gap-4 hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/deal of the day 1.png" alt="Ins" class="w-24 h-24 object-cover rounded-xl shrink-0">
+                <div>
+                    <h3 class="font-bold text-sm mb-0.5">Instax Mini 12 Camera</h3>
+                    <p class="text-xs text-gray-500 mb-1">Fujifilm</p>
+                    <p class="font-semibold text-sm mb-3">₹ 4,450</p>
+                    <button class="bg-[#1796A5] text-white text-xs font-bold py-1.5 px-4 rounded hover:bg-[#137f8c] transition-colors uppercase tracking-wide">
+                       <a href="basket.html" class="text-white no-underline">Add to Cart</a>
+                    </button>
+                </div>
+            </div>
+            <!-- Deal Card 2 -->
+            <div class="border-2 border-[#1796A5] rounded-2xl p-4 flex items-center gap-4 hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/deal of the day 2.png" alt="Projector" class="w-24 h-24 object-cover rounded-xl shrink-0">
+                <div>
+                    <h3 class="font-bold text-sm mb-0.5">Portable Projector</h3>
+                    <p class="text-xs text-gray-500 mb-1">Anker</p>
+                    <p class="font-semibold text-sm mb-3">₹ 5,400</p>
+                    <button class="bg-[#1796A5] text-white text-xs font-bold py-1.5 px-4 rounded hover:bg-[#137f8c] transition-colors uppercase tracking-wide">
+                        <a href="basket.html" class="text-white no-underline">Add to Cart</a>
+                    </button>
+                </div>
+            </div>
+            <!-- Deal Card 3 -->
+            <div class="border-2 border-[#1796A5] rounded-2xl p-4 flex items-center gap-4 hover:shadow-md transition-shadow">
+                <img src="./Assets/Images/deal of the day 3.png" alt="Powerbank" class="w-24 h-24 object-cover rounded-xl shrink-0">
+                <div>
+                    <h3 class="font-bold text-sm mb-0.5">Magsafe Powerbank</h3>
+                    <p class="text-xs text-gray-500 mb-1">Green Lion</p>
+                    <p class="font-semibold text-sm mb-3">₹ 1,200</p>
+                    <button class="bg-[#1796A5] text-white text-xs font-bold py-1.5 px-4 rounded hover:bg-[#137f8c] transition-colors uppercase tracking-wide">
+                        <a href="basket.html" class="text-white no-underline">Add to Cart</a>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop by Category (Image 6) -->
+    <section class="bg-[#dff0f2] px-6 md:px-16 py-10">
+        <h2 class="text-2xl font-bold mb-8">Shop by Category</h2>
+        <div class="grid grid-cols-4 md:grid-cols-7 gap-4">
+            <!-- Category 1 -->
+            <div class="flex flex-col items-center gap-2 cursor-pointer group">
+                <div class="w-full aspect-square rounded-xl overflow-hidden">
+                    <img src="./Assets/Images/shop home 1.png" alt="Apple iPad" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <p class="font-bold text-xs text-center">Apple Ipad</p>
+                <p class="text-xs text-gray-500 -mt-1 text-center">12 products</p>
+            </div>
+            <!-- Category 2 -->
+            <div class="flex flex-col items-center gap-2 cursor-pointer group">
+                <div class="w-full aspect-square rounded-xl overflow-hidden">
+                    <img src="./Assets/Images/shop home 2.png" alt="Earbuds" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <p class="font-bold text-xs text-center">Earbuds</p>
+                <p class="text-xs text-gray-500 -mt-1 text-center">20 products</p>
+            </div>
+            <!-- Category 3 -->
+            <div class="flex flex-col items-center gap-2 cursor-pointer group">
+                <div class="w-full aspect-square rounded-xl overflow-hidden">
+                    <img src="./Assets/Images/shop home 3.png" alt="Smart Watch" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <p class="font-bold text-xs text-center">Smart Watch</p>
+                <p class="text-xs text-gray-500 -mt-1 text-center">13 products</p>
+            </div>
+            <!-- Category 4 -->
+            <div class="flex flex-col items-center gap-2 cursor-pointer group">
+                <div class="w-full aspect-square rounded-xl overflow-hidden">
+                    <img src="./Assets/Images/shop home 4.png" alt="Speaker" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <p class="font-bold text-xs text-center">Speaker</p>
+                <p class="text-xs text-gray-500 -mt-1 text-center">27 products</p>
+            </div>
+            <!-- Category 5 -->
+            <div class="flex flex-col items-center gap-2 cursor-pointer group">
+                <div class="w-full aspect-square rounded-xl overflow-hidden">
+                    <img src="./Assets/Images/shop home 5.png" alt="Gaming" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <p class="font-bold text-xs text-center">Gaming</p>
+                <p class="text-xs text-gray-500 -mt-1 text-center">14 products</p>
+            </div>
+            <!-- Category 6 -->
+            <div class="flex flex-col items-center gap-2 cursor-pointer group">
+                <div class="w-full aspect-square rounded-xl overflow-hidden">
+                    <img src="./Assets/Images/shop home 6.png" alt="Headphones" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <p class="font-bold text-xs text-center">Headphones</p>
+                <p class="text-xs text-gray-500 -mt-1 text-center">32 products</p>
+            </div>
+            <!-- Category 7 -->
+            <div class="flex flex-col items-center gap-2 cursor-pointer group">
+                <div class="w-full aspect-square rounded-xl overflow-hidden">
+                    <img src="./Assets/Images/shop home 7.png" alt="Mouse" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <p class="font-bold text-xs text-center">Mouse</p>
+                <p class="text-xs text-gray-500 -mt-1 text-center">20 products</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Cards - Warm Tone (Image 7) -->
+    <section class="px-6 md:px-16 py-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Promo Card 1 -->
+            <div class="relative rounded-2xl overflow-hidden min-h-[220px] flex flex-col justify-between">
+                <img src="./Assets/Images/ear buds poster home.png" alt="Airpods Max" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-[#c8a882]/60 rounded-2xl"></div>
+                <div class="relative z-10 p-6">
+                    <h3 class="text-white font-bold text-lg leading-snug">Buy Airpods Max Bluetooth</h3>
+                </div>
+                <div class="relative z-10 p-6 pt-0">
+                    <a href="#" class="inline-flex items-center gap-2 bg-white text-[#131313] font-bold text-sm py-2 px-5 rounded-full hover:bg-gray-100 transition-colors">
+                        Shop Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Promo Card 2 -->
+            <div class="relative rounded-2xl overflow-hidden min-h-[220px] flex flex-col justify-between">
+                <img src="./Assets/Images/mouse poster home.png" alt="Wireless Mouse" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-[#d4c49a]/60 rounded-2xl"></div>
+                <div class="relative z-10 p-6">
+                    <h3 class="text-white font-bold text-lg leading-snug">Get Wireless Matte Mouse</h3>
+                </div>
+                <div class="relative z-10 p-6 pt-0">
+                    <a href="#" class="inline-flex items-center gap-2 bg-white text-[#131313] font-bold text-sm py-2 px-5 rounded-full hover:bg-gray-100 transition-colors">
+                        Shop Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Promo Card 3 -->
+            <div class="relative rounded-2xl overflow-hidden min-h-[220px] flex flex-col justify-between">
+                <img src="./Assets/Images/smart watch poster home.png" alt="Smart Watch" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-[#b8a870]/60 rounded-2xl"></div>
+                <div class="relative z-10 p-6">
+                    <h3 class="text-white font-bold text-lg leading-snug">Buy Huami Smart Watch</h3>
+                </div>
+                <div class="relative z-10 p-6 pt-0">
+                    <a href="#" class="inline-flex items-center gap-2 bg-white text-[#131313] font-bold text-sm py-2 px-5 rounded-full hover:bg-gray-100 transition-colors">
+                        Shop Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="bg-[#1a1a1a] text-white px-6 md:px-16 pt-14 pb-6">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-gray-700">
+
+        <!-- Discover -->
+        <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-5">Discover</p>
+            <ul class="space-y-3">
+                <li><a href="#" class="text-lg font-semibold hover:text-[#1796A5] transition-colors">Delivery Terms</a></li>
+                <li><a href="#" class="text-lg font-semibold hover:text-[#1796A5] transition-colors">Contact Us</a></li>
+                <li><a href="#" class="text-lg font-semibold hover:text-[#1796A5] transition-colors">How to Place Order</a></li>
+                <li><a href="#" class="text-lg font-semibold hover:text-[#1796A5] transition-colors">Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <!-- Continue Shopping -->
+        <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-5">Continue Shopping</p>
+            <ul class="space-y-3">
+                <li><a href="#" class="text-lg font-semibold hover:text-[#1796A5] transition-colors">Small Gadgets</a></li>
+                <li><a href="#" class="text-lg font-semibold hover:text-[#1796A5] transition-colors">Gaming</a></li>
+                <li><a href="#" class="text-lg font-semibold hover:text-[#1796A5] transition-colors">Smart Watch</a></li>
+                <li><a href="#" class="text-lg font-semibold hover:text-[#1796A5] transition-colors">Headphones</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-5">S.T.Tech</p>
+            <address class="not-italic space-y-3 text-base font-semibold leading-relaxed">
+                <p>No.5, South Fairlands,<br>Yercaud Main Road, Salem,<br>Tamilnadu</p>
+                <p><a href="tel:+919000090101" class="hover:text-[#1796A5] transition-colors">+91 90000 90101</a></p>
+                <p><a href="tel:+919210254879" class="hover:text-[#1796A5] transition-colors">+91 92102 54879</a></p>
+                <p><a href="mailto:info@srtech.com" class="hover:text-[#1796A5] transition-colors">info@srtech.com</a></p>
+            </address>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-6 flex flex-col items-center gap-4">
+        <!-- Social Icons -->
+        <div class="flex items-center gap-5 text-xl">
+            <a href="#" class="hover:text-[#1796A5] transition-colors"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="hover:text-[#1796A5] transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="hover:text-[#1796A5] transition-colors"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="hover:text-[#1796A5] transition-colors"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="hover:text-[#1796A5] transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="hover:text-[#1796A5] transition-colors"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p class="text-sm text-gray-400 font-semibold">S.T. TECH &copy; 2020 All Rights Reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>
